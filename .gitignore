@@ -1,0 +1,17 @@
+*.exe
+*.o
+*.obj
+*.out
+*.app
+*.bin
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+.cph/
+Thumbs.db
+.DS_Store
+*.in
+*.ans
+*.svg
